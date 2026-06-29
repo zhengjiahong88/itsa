@@ -1,0 +1,1 @@
+print(' '.join(dict.fromkeys(word.lower() for word in input().split())))

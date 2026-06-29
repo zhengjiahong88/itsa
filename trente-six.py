@@ -1,0 +1,5 @@
+year = int(input())
+if year % 4: print("Common Year")
+elif year % 100: print("Bissextile Year")
+elif year % 400: print("Common Year")
+else: print("Bissextile Year")
